@@ -14,9 +14,9 @@ The two sensors are mounted back to back and rotate through a mechanical sweep o
 
 *Two HC-SR04 ultrasonic sensors mounted in opposite directions on a servomotor-driven support.*
 
-### Operation system
+### Functional system
 
-![Functional device](assets/functional-system.gif)
+![Functional system demonstration](assets/functional-system.gif)
 
 *Original functional test showing the servomotor-driven ultrasonic radar during operation.*
 
